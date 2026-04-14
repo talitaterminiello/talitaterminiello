@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👩‍💻 Talita Terminiello
 
-<!--
-**talitaterminiello/talitaterminiello** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Professora de Matemática
+📊 Em transição para Ciência de Dados
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Sou professora com mais de 10 anos de experiência em educação, atualmente migrando para a área de Ciência de Dados.
+
+Tenho interesse em:
+
+* Análise de dados educacionais
+* Visualização de dados
+* Tecnologia aplicada à educação
+
+---
+
+## 🛠️ Tecnologias em aprendizado
+
+* Python
+* Pandas
+* Excel / Google Sheets
+* Power BI
+
+---
+
+## 📊 Projetos
+
+🔹 Em construção...
+
+---
+
+## 📫 Contato
+
+* Email: [talita.lopesferreira@gmail.com](mailto:talita.lopesferreira@gmail.com)
